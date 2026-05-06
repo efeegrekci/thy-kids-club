@@ -1,0 +1,80 @@
+{
+  "onboarding": {
+    "welcome": "Welcome, Explorer!",
+    "selectAge": "How old are you?",
+    "age47": "4-7 Years",
+    "age811": "8-11 Years",
+    "age12plus": "12+ Years",
+    "selectLanguage": "Select language",
+    "start": "Start the Adventure!",
+    "reset": "Reset"
+  },
+  "hud": {
+    "journeyProgress": "Journey Progress",
+    "timeRemaining": "Time Remaining",
+    "distanceLeft": "Distance Left",
+    "altitude": "Altitude",
+    "focusAircraft": "Focus on Aircraft",
+    "encourage": "You're doing great!",
+    "approaching": "Almost there!",
+    "lotsOfAdventure": "Lots of adventure!",
+    "flyingHigh": "Flying high!",
+    "hiExplorer": "Hi, Explorer!",
+    "settings": "Settings",
+    "ageGroup": "Age Group",
+    "language": "Language"
+  },
+  "nav": {
+    "map": "Map",
+    "flightInfo": "Flight Info",
+    "funFacts": "Fun Facts",
+    "games": "Games",
+    "profile": "My Profile",
+    "settings": "Settings"
+  },
+  "quiz": {
+    "title": "Quiz Time!",
+    "correct": "Great! Correct answer!",
+    "wrong": "So close! The correct answer is:",
+    "points": "+{{points}} Points",
+    "next": "Continue",
+    "close": "Close"
+  },
+  "passport": {
+    "title": "My Passport",
+    "points": "{{points}} Points",
+    "level": {
+      "rookie": "Rookie Explorer",
+      "pilot": "Pilot",
+      "captain": "Captain"
+    },
+    "badges": "My Badges",
+    "stamps": "My Stamps",
+    "noBadges": "No badges yet. Keep exploring!"
+  },
+  "badge": {
+    "firstCorrect": "First Correct",
+    "firstCorrect.desc": "You got your first quiz answer right!",
+    "quizStreak5": "Knowledge Pilot",
+    "quizStreak5.desc": "5 correct quiz answers in a row!",
+    "firstCountry": "First Country",
+    "firstCountry.desc": "You crossed your first country!",
+    "explorer3": "European Traveler",
+    "explorer3.desc": "Passed through 3 countries!",
+    "globeTrotter": "Globe Trotter",
+    "globeTrotter.desc": "Passed through 5 different countries!"
+  },
+  "badges": {
+    "curious_explorer": "Curious Explorer",
+    "curious_explorer_desc": "You read your first popup!",
+    "europe_traveler": "European Traveler",
+    "europe_traveler_desc": "Passed through 3 countries!",
+    "knowledgeable_pilot": "Knowledgeable Pilot",
+    "knowledgeable_pilot_desc": "5 correct quiz answers!"
+  },
+  "common": {
+    "close": "Close",
+    "back": "Back",
+    "loading": "Loading..."
+  }
+}

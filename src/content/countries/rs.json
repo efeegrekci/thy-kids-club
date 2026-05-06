@@ -1,0 +1,28 @@
+{
+  "code": "RS",
+  "nameKey": "country.RS",
+  "capital": "Belgrad",
+  "flagEmoji": "🇷🇸",
+  "greetingPhrase": "Zdravo!",
+  "funFacts": [
+    {
+      "id": "rs-1",
+      "text": "Sırbistan'da iki büyük nehir birleşir — Sava ile Tuna! Belgrad tam bu birleşim noktasında kurulmuş. Eski Slavca'da 'Beli Grad' beyaz şehir demek. 🏰",
+      "minAge": 4,
+      "maxAge": 99
+    },
+    {
+      "id": "rs-2",
+      "text": "Nikola Tesla Sırbistanlı! Elektrik ampulünü icad eden, radyoyu bulan bu dahi bilim insanı bugün Sırpların en büyük gururu. 💡",
+      "minAge": 4,
+      "maxAge": 99
+    },
+    {
+      "id": "rs-3",
+      "text": "Sırbistan ahududu (çilek benzeri meyve) üretiminde dünya lideri! Dünyadaki ahududunun yaklaşık yüzde 30'u buradan geliyor. 🍓",
+      "minAge": 8,
+      "maxAge": 99
+    }
+  ],
+  "landmarks": []
+}

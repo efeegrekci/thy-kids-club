@@ -1,0 +1,66 @@
+.sideNav {
+  position: absolute;
+  right: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 15;
+  font-family: 'Fredoka', sans-serif;
+}
+
+.navCard {
+  background: white;
+  border-radius: 24px;
+  padding: 8px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.navBtn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  padding: 12px 14px;
+  border: none;
+  background: transparent;
+  border-radius: 16px;
+  cursor: pointer;
+  min-width: 72px;
+  transition: all 0.18s ease;
+  font-family: inherit;
+}
+
+.navBtn:hover:not(.navBtnActive) {
+  background: #f0e8ff;
+  transform: scale(1.05);
+}
+
+.navBtnActive {
+  background: linear-gradient(135deg, #9c6dd8 0%, #6b46c1 100%);
+  color: white;
+  box-shadow: 0 6px 20px rgba(107, 70, 193, 0.45);
+  transform: scale(1.06);
+}
+
+.navBtnActive .navLabel {
+  color: white;
+}
+
+.navBtnActive:hover {
+  background: linear-gradient(135deg, #9c6dd8 0%, #6b46c1 100%);
+  transform: scale(1.08);
+}
+
+.navIcon {
+  font-size: 1.8rem;
+  line-height: 1;
+}
+
+.navLabel {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #555;
+  letter-spacing: 0.2px;
+}

@@ -1,0 +1,28 @@
+{
+  "code": "BG",
+  "nameKey": "country.BG",
+  "capital": "Sofya",
+  "flagEmoji": "🇧🇬",
+  "greetingPhrase": "Zdraveyte!",
+  "funFacts": [
+    {
+      "id": "bg-1",
+      "text": "Bulgaristan'da baş sallayarak 'evet', başı sağa-sola sallayarak 'hayır' denir — bizimle tam tersi! Bir Bulgar'la anlaşmaya çalışmak kafaları karıştırabilir! 😄",
+      "minAge": 4,
+      "maxAge": 99
+    },
+    {
+      "id": "bg-2",
+      "text": "Dünyadaki en eski altın hazinesi Bulgaristan'da bulundu! 6000 yıl önce yapılmış altın takılar Varna'da keşfedildi. 🥇",
+      "minAge": 4,
+      "maxAge": 99
+    },
+    {
+      "id": "bg-3",
+      "text": "Kiril alfabesi Bulgaristan'da icat edildi! 9. yüzyılda Aziz Kiril ve Metodius bu alfabeyi yazdı. Bugün Rusya ve birçok ülke bu alfabeyi kullanıyor. 📝",
+      "minAge": 8,
+      "maxAge": 99
+    }
+  ],
+  "landmarks": []
+}

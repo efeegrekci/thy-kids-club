@@ -1,0 +1,93 @@
+.panel {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 20px;
+  font-family: 'Fredoka', sans-serif;
+  height: 100%;
+  overflow-y: auto;
+}
+
+.title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin: 0;
+}
+
+.empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  text-align: center;
+  padding: 32px 16px;
+  color: #888;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.emptyIcon {
+  font-size: 3.5rem;
+}
+
+.countryCard {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: linear-gradient(135deg, #fff7e6, #fff0f5);
+  border-radius: 16px;
+  padding: 16px;
+  border: 2px solid #ffe0b2;
+}
+
+.flag {
+  font-size: 3rem;
+  line-height: 1;
+}
+
+.countryInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.greeting {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #1a1a2e;
+}
+
+.capital {
+  font-size: 0.9rem;
+  color: #666;
+  font-weight: 600;
+}
+
+.factsList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.factCard {
+  background: white;
+  border-radius: 14px;
+  padding: 14px 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.07);
+  border-left: 4px solid #4fa3d1;
+}
+
+.factText {
+  margin: 0;
+  font-size: 0.92rem;
+  color: #1a1a2e;
+  line-height: 1.5;
+  font-weight: 500;
+}
+
+.noFacts {
+  text-align: center;
+  color: #aaa;
+  font-size: 0.88rem;
+}

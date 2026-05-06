@@ -1,0 +1,34 @@
+{
+  "code": "FR",
+  "nameKey": "country.FR",
+  "capital": "Paris",
+  "flagEmoji": "🇫🇷",
+  "greetingPhrase": "Bonjour!",
+  "funFacts": [
+    {
+      "id": "fr-1",
+      "text": "Paris'teki Louvre müzesini gezmek için her esere 30 saniye baksan 100 günden fazla sürer! Dünyanın en büyük ve en çok ziyaret edilen müzesi. 🖼️",
+      "minAge": 4,
+      "maxAge": 99
+    },
+    {
+      "id": "fr-2",
+      "text": "Fransa'da 246 farklı peynir türü var! Bir Fransız her gün peynir yer, yılda ortalama 26 kilogram! Bunu bir haftada yetersem tadı mı gider sorusu hâlâ tartışılıyor. 🧀",
+      "minAge": 4,
+      "maxAge": 99
+    },
+    {
+      "id": "fr-3",
+      "text": "Eyfel Kulesi her yaz 15 santimetre uzar! Çelik güneşte ısınınca genişler. Kış gelince tekrar küçülür. Canlı bir bina gibi nefes alıp veriyor! 🗼",
+      "minAge": 4,
+      "maxAge": 99
+    },
+    {
+      "id": "fr-4",
+      "text": "Fransa'da köpekler her yere girebilir! Restoranlar, mağazalar, hatta bazı oteller... Köpekler Fransa'da gerçek anlamda 'en iyi dost' muamelesi görüyor. 🐕",
+      "minAge": 8,
+      "maxAge": 99
+    }
+  ],
+  "landmarks": []
+}

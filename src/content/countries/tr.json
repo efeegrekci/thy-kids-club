@@ -1,0 +1,34 @@
+{
+  "code": "TR",
+  "nameKey": "country.TR",
+  "capital": "Ankara",
+  "flagEmoji": "🇹🇷",
+  "greetingPhrase": "Merhaba!",
+  "funFacts": [
+    {
+      "id": "tr-1",
+      "text": "Türkiye iki kıtada aynı anda bulunan tek ülke! İstanbul'un bir yarısı Avrupa'da, diğer yarısı Asya'da. Boğaz köprüsünü geçince kıta değiştiriyorsun! 🌉",
+      "minAge": 4,
+      "maxAge": 99
+    },
+    {
+      "id": "tr-2",
+      "text": "Türkiye çay içmede dünya birincisi! Her Türk yılda ortalama 3 kilogram çay içiyor. Küçük bardakla servis edilir çünkü sıcak içmek için! ☕",
+      "minAge": 4,
+      "maxAge": 99
+    },
+    {
+      "id": "tr-3",
+      "text": "İstanbul'un 7 tepesi üzerine kurulduğu söylenir — tıpkı Roma gibi! Tarihte hangi şehrin büyük olduğu tepelere bakılarak anlaşılırmış. 🏔️",
+      "minAge": 8,
+      "maxAge": 99
+    },
+    {
+      "id": "tr-4",
+      "text": "Türkiye'de 18 farklı UNESCO Dünya Mirası var! Efes, Kapadokya, Troya, Göbekli Tepe... 12.000 yıllık insanlık tarihi bu topraklarda gömülü. 🏺",
+      "minAge": 8,
+      "maxAge": 99
+    }
+  ],
+  "landmarks": []
+}

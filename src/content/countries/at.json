@@ -1,0 +1,28 @@
+{
+  "code": "AT",
+  "nameKey": "country.AT",
+  "capital": "Viyana",
+  "flagEmoji": "🇦🇹",
+  "greetingPhrase": "Grüß Gott!",
+  "funFacts": [
+    {
+      "id": "at-1",
+      "text": "Mozart 5 yaşında keman ve piyano çalıyordu, 6 yaşında müzik besteli yapıyordu! Bu müzik dahisi Viyana'da doğmadı ama burada büyük şöhret kazandı. 🎵",
+      "minAge": 4,
+      "maxAge": 99
+    },
+    {
+      "id": "at-2",
+      "text": "Avusturya'da kar küresi icat edildi! 1900'de bir Viyana'lı camın içinde kar saçılan bu sevimli bibloyu yaptı. Bugün dünyanın her yerinde satılıyor. ❄️",
+      "minAge": 4,
+      "maxAge": 99
+    },
+    {
+      "id": "at-3",
+      "text": "Viyana Filarmoni Orkestrası her yıl 1 Ocak'ta dünyaya canlı yayın yapıyor! Milyonlarca insan bu konseri izliyor — dünyanın en çok izlenen klasik müzik etkinliği. 🎻",
+      "minAge": 8,
+      "maxAge": 99
+    }
+  ],
+  "landmarks": []
+}

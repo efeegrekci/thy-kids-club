@@ -1,0 +1,80 @@
+{
+  "onboarding": {
+    "welcome": "Hoş geldin, Kaşif!",
+    "selectAge": "Kaç yaşındasın?",
+    "age47": "4-7 Yaş",
+    "age811": "8-11 Yaş",
+    "age12plus": "12+ Yaş",
+    "selectLanguage": "Dil seç",
+    "start": "Maceraya Başla!",
+    "reset": "Sıfırla"
+  },
+  "hud": {
+    "journeyProgress": "Yolculuk İlerlemesi",
+    "timeRemaining": "Kalan Süre",
+    "distanceLeft": "Kalan Mesafe",
+    "altitude": "İrtifa",
+    "focusAircraft": "Uçağa Odaklan",
+    "encourage": "Harika gidiyorsun!",
+    "approaching": "Yaklaşıyoruz!",
+    "lotsOfAdventure": "Çok macera var!",
+    "flyingHigh": "Yüksekten uçuyorsun!",
+    "hiExplorer": "Merhaba, Kaşif!",
+    "settings": "Ayarlar",
+    "ageGroup": "Yaş Grubu",
+    "language": "Dil / Language"
+  },
+  "nav": {
+    "map": "Harita",
+    "flightInfo": "Uçuş Bilgisi",
+    "funFacts": "İlginç Bilgiler",
+    "games": "Oyunlar",
+    "profile": "Profilim",
+    "settings": "Ayarlar"
+  },
+  "quiz": {
+    "title": "Quiz Zamanı!",
+    "correct": "Harika! Doğru cevap!",
+    "wrong": "Yakındın! Doğru cevap:",
+    "points": "+{{points}} Puan",
+    "next": "Devam Et",
+    "close": "Kapat"
+  },
+  "passport": {
+    "title": "Pasaportum",
+    "points": "{{points}} Puan",
+    "level": {
+      "rookie": "Acemi Kaşif",
+      "pilot": "Pilot",
+      "captain": "Kaptan"
+    },
+    "badges": "Rozetlerim",
+    "stamps": "Damgalarım",
+    "noBadges": "Henüz rozet kazanmadın. Maceraya devam et!"
+  },
+  "badge": {
+    "firstCorrect": "İlk Doğru",
+    "firstCorrect.desc": "Quiz'de ilk doğru cevabını verdin!",
+    "quizStreak5": "Bilgili Pilot",
+    "quizStreak5.desc": "Quiz'de 5 doğru cevap verdin!",
+    "firstCountry": "İlk Ülke",
+    "firstCountry.desc": "İlk ülkeden geçtin!",
+    "explorer3": "Avrupa Gezgini",
+    "explorer3.desc": "3 ülkeden geçtin!",
+    "globeTrotter": "Dünya Gezgini",
+    "globeTrotter.desc": "5 farklı ülkeden geçtin!"
+  },
+  "badges": {
+    "curious_explorer": "Meraklı Kaşif",
+    "curious_explorer_desc": "İlk popup'ı okudun!",
+    "europe_traveler": "Avrupa Gezgini",
+    "europe_traveler_desc": "3 ülkeden geçtin!",
+    "knowledgeable_pilot": "Bilgili Pilot",
+    "knowledgeable_pilot_desc": "Quiz'de 5 doğru cevap!"
+  },
+  "common": {
+    "close": "Kapat",
+    "back": "Geri",
+    "loading": "Yükleniyor..."
+  }
+}

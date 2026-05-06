@@ -1,0 +1,28 @@
+{
+  "code": "HU",
+  "nameKey": "country.HU",
+  "capital": "Budapeşte",
+  "flagEmoji": "🇭🇺",
+  "greetingPhrase": "Szia!",
+  "funFacts": [
+    {
+      "id": "hu-1",
+      "text": "Budapeşte aslında iki şehirdi! Buda (tepeli taraf) ve Pest (düz taraf) 1873'te birleşti. Tuna Nehri onları hâlâ ikiye böler. 🌊",
+      "minAge": 4,
+      "maxAge": 99
+    },
+    {
+      "id": "hu-2",
+      "text": "Rubik Küpü Macar mucit Ernő Rubik tarafından icat edildi! 1974'te dünyaya tanıtıldı ve bugüne kadar 400 milyondan fazla satıldı. 🎲",
+      "minAge": 4,
+      "maxAge": 99
+    },
+    {
+      "id": "hu-3",
+      "text": "Macaristan'ın başkenti Budapeşte dünyanın en sıcak su kaynaklarına sahip! Şehrin altında yüzden fazla termal su kaynağı var. 🛁",
+      "minAge": 8,
+      "maxAge": 99
+    }
+  ],
+  "landmarks": []
+}

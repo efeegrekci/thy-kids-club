@@ -1,0 +1,479 @@
+[
+  {
+    "id": "q-tr-capital",
+    "countryCode": "TR", "minAge": 4, "maxAge": 99,
+    "question": "Türkiye'nin başkenti hangisidir?",
+    "emoji": "🇹🇷",
+    "options": ["İstanbul", "Ankara", "İzmir", "Antalya"],
+    "correctIndex": 1,
+    "explanation": "Ankara Türkiye'nin başkentidir! İstanbul daha büyük olsa da 1923'ten beri başkent Ankara."
+  },
+  {
+    "id": "q-tr-continents",
+    "countryCode": "TR", "minAge": 8, "maxAge": 99,
+    "question": "Türkiye kaç kıtada yer alır?",
+    "emoji": "🌍",
+    "options": ["1", "2", "3", "4"],
+    "correctIndex": 1,
+    "explanation": "Türkiye hem Avrupa'da hem Asya'da! İstanbul Boğazı iki kıtayı birbirinden ayırır."
+  },
+  {
+    "id": "q-tr-bosphorus",
+    "countryCode": "TR", "minAge": 4, "maxAge": 99,
+    "question": "İstanbul Boğazı hangi iki kıtayı birbirinden ayırır?",
+    "emoji": "🌉",
+    "options": ["Afrika ve Asya", "Avrupa ve Asya", "Amerika ve Avrupa", "Okyanusya ve Asya"],
+    "correctIndex": 1,
+    "explanation": "İstanbul Boğazı Avrupa ile Asya'yı ayırır! İstanbul bu yüzden dünyanın tek iki kıtalı şehridir."
+  },
+  {
+    "id": "q-tr-hagiasophia",
+    "countryCode": "TR", "minAge": 4, "maxAge": 99,
+    "question": "Ayasofya kaç yıl önce inşa edildi?",
+    "emoji": "🕌",
+    "options": ["500 yıl önce", "1000 yıl önce", "1500 yıl önce", "2000 yıl önce"],
+    "correctIndex": 2,
+    "explanation": "Ayasofya yaklaşık 1500 yıl önce, 537 yılında yapıldı! Hem kilise hem de cami olarak kullanıldı."
+  },
+  {
+    "id": "q-tr-flag",
+    "countryCode": "TR", "minAge": 4, "maxAge": 99,
+    "question": "Türk bayrağında hangi semboller var?",
+    "emoji": "🇹🇷",
+    "options": ["Güneş ve yıldız", "Ay ve yıldız", "Hilal ve güneş", "Ay ve güneş"],
+    "correctIndex": 1,
+    "explanation": "Türk bayrağında kırmızı zemin üzerinde beyaz ay yıldız bulunur! Bu sembol 700 yılı aşkın süredir kullanılıyor."
+  },
+  {
+    "id": "q-bg-alphabet",
+    "countryCode": "BG", "minAge": 8, "maxAge": 99,
+    "question": "Kiril alfabesi hangi ülkede icat edildi?",
+    "emoji": "📝",
+    "options": ["Rusya", "Türkiye", "Bulgaristan", "Yunanistan"],
+    "correctIndex": 2,
+    "explanation": "Kiril alfabesi 9. yüzyılda Bulgaristan'da icat edildi! Aziz Kiril ve Metodius tarafından."
+  },
+  {
+    "id": "q-bg-rose",
+    "countryCode": "BG", "minAge": 4, "maxAge": 99,
+    "question": "Bulgaristan dünyanın en fazla neyi üretir?",
+    "emoji": "🌹",
+    "options": ["Çikolata", "Gül yağı", "Çilek", "Lavanta"],
+    "correctIndex": 1,
+    "explanation": "Bulgaristan dünyanın en fazla gül yağı üreten ülkesidir! Gül Vadisi her yıl milyonlarca gül toplanır."
+  },
+  {
+    "id": "q-rs-tesla",
+    "countryCode": "RS", "minAge": 4, "maxAge": 99,
+    "question": "Nikola Tesla hangi ülkedendir?",
+    "emoji": "⚡",
+    "options": ["ABD", "Almanya", "Sırbistan", "İtalya"],
+    "correctIndex": 2,
+    "explanation": "Nikola Tesla Sırp asıllı! Elektrik alanında devrim yaratan bu dahi, modern dünyanın mimarlarından."
+  },
+  {
+    "id": "q-rs-belgrade",
+    "countryCode": "RS", "minAge": 4, "maxAge": 99,
+    "question": "Sırbistan'ın başkenti hangisidir?",
+    "emoji": "🏙️",
+    "options": ["Saraybosna", "Zagreb", "Belgrad", "Üsküp"],
+    "correctIndex": 2,
+    "explanation": "Belgrad Sırbistan'ın başkentidir! Tuna ve Sava nehirlerinin birleştiği yerde kurulmuş tarihi bir şehir."
+  },
+  {
+    "id": "q-hu-rubik",
+    "countryCode": "HU", "minAge": 4, "maxAge": 99,
+    "question": "Rubik Küpü hangi ülkeden bir mucit tarafından icat edildi?",
+    "emoji": "🎲",
+    "options": ["Fransa", "Macaristan", "Almanya", "Japonya"],
+    "correctIndex": 1,
+    "explanation": "Rubik Küpü 1974'te Macar mucit Ernő Rubik tarafından icat edildi! 400 milyondan fazla satıldı."
+  },
+  {
+    "id": "q-hu-budapest",
+    "countryCode": "HU", "minAge": 4, "maxAge": 99,
+    "question": "Budapeşte hangi nehir üzerinde kurulmuştur?",
+    "emoji": "🌊",
+    "options": ["Ren", "Tuna", "Volga", "Nil"],
+    "correctIndex": 1,
+    "explanation": "Budapeşte Tuna Nehri üzerinde kurulmuştur! Şehir aslında Buda ve Pest olmak üzere iki ayrı şehirden oluşuyordu."
+  },
+  {
+    "id": "q-hu-thermal",
+    "countryCode": "HU", "minAge": 8, "maxAge": 99,
+    "question": "Budapeşte'de kaç tane termal kaplıca vardır?",
+    "emoji": "♨️",
+    "options": ["10", "50", "100'den fazla", "200'den fazla"],
+    "correctIndex": 2,
+    "explanation": "Budapeşte'de 100'den fazla termal kaplıca var! Bu yüzden 'Banyolar Şehri' olarak da bilinir."
+  },
+  {
+    "id": "q-at-mozart",
+    "countryCode": "AT", "minAge": 4, "maxAge": 99,
+    "question": "Mozart kaç yaşında müzik bestelemaya başladı?",
+    "emoji": "🎵",
+    "options": ["3", "6", "10", "15"],
+    "correctIndex": 1,
+    "explanation": "Mozart 6 yaşında müzik besteli yapmaya başladı! 5 yaşında ise keman ve piyano çalıyordu."
+  },
+  {
+    "id": "q-at-capital",
+    "countryCode": "AT", "minAge": 4, "maxAge": 99,
+    "question": "Avusturya'nın başkenti hangisidir?",
+    "emoji": "🎼",
+    "options": ["Salzburg", "Innsbruck", "Viyana", "Graz"],
+    "correctIndex": 2,
+    "explanation": "Viyana Avusturya'nın başkentidir! Müzik ve sanatın kalbi olan bu şehir 'Müzik Başkenti' olarak bilinir."
+  },
+  {
+    "id": "q-at-alps",
+    "countryCode": "AT", "minAge": 4, "maxAge": 99,
+    "question": "Avusturya'nın büyük bir kısmını hangi dağ sistemi kaplar?",
+    "emoji": "⛰️",
+    "options": ["Pireneler", "Alpler", "Karpatlar", "Dolomitler"],
+    "correctIndex": 1,
+    "explanation": "Avusturya'nın yaklaşık üçte ikisi Alplerle kaplıdır! Bu dağlar kayak ve doğa tutkunları için cennettir."
+  },
+  {
+    "id": "q-de-bread",
+    "countryCode": "DE", "minAge": 4, "maxAge": 99,
+    "question": "Almanya'da kaç farklı çeşit ekmek yapılır?",
+    "emoji": "🍞",
+    "options": ["50'den fazla", "100'den fazla", "200'den fazla", "300'den fazla"],
+    "correctIndex": 3,
+    "explanation": "Almanya'da 300'den fazla ekmek çeşidi var! Ekmek kültürü UNESCO tarafından miras ilan edildi."
+  },
+  {
+    "id": "q-de-capital",
+    "countryCode": "DE", "minAge": 4, "maxAge": 99,
+    "question": "Almanya'nın başkenti hangisidir?",
+    "emoji": "🇩🇪",
+    "options": ["Münih", "Hamburg", "Frankfurt", "Berlin"],
+    "correctIndex": 3,
+    "explanation": "Berlin Almanya'nın başkentidir! Dünyanın en büyük şehirlerinden biri ve sanat-kültür merkezidir."
+  },
+  {
+    "id": "q-de-oktoberfest",
+    "countryCode": "DE", "minAge": 4, "maxAge": 99,
+    "question": "Almanya'nın ünlü Oktoberfest festivali hangi şehirde düzenlenir?",
+    "emoji": "🎪",
+    "options": ["Berlin", "Hamburg", "Münih", "Köln"],
+    "correctIndex": 2,
+    "explanation": "Oktoberfest Münih'te düzenlenir! Her yıl 6 milyondan fazla ziyaretçi çeken dünya'nın en büyük festivali."
+  },
+  {
+    "id": "q-de-neuschwanstein",
+    "countryCode": "DE", "minAge": 4, "maxAge": 99,
+    "question": "Disney şatolarının ilham kaynağı olan Neuschwanstein Şatosu hangi ülkededir?",
+    "emoji": "🏰",
+    "options": ["Avusturya", "İsviçre", "Almanya", "Fransa"],
+    "correctIndex": 2,
+    "explanation": "Neuschwanstein Şatosu Almanya'nın Bavyera eyaletindedir! Walt Disney bu şatoyu gördükten sonra Sindirella Şatosunu tasarladı."
+  },
+  {
+    "id": "q-fr-eiffel",
+    "countryCode": "FR", "minAge": 4, "maxAge": 99,
+    "question": "Eyfel Kulesi yaz aylarında ne kadar uzar?",
+    "emoji": "🗼",
+    "options": ["5 cm", "10 cm", "15 cm", "30 cm"],
+    "correctIndex": 2,
+    "explanation": "Eyfel Kulesi yazın 15 cm uzar! Çelik güneşte ısınınca genişler. Fizik harika değil mi?"
+  },
+  {
+    "id": "q-fr-cheese",
+    "countryCode": "FR", "minAge": 8, "maxAge": 99,
+    "question": "Fransa'da kaç farklı peynir türü vardır?",
+    "emoji": "🧀",
+    "options": ["46", "100", "246", "500"],
+    "correctIndex": 2,
+    "explanation": "Fransa'da 246 farklı peynir türü var! Bir Fransız yılda ortalama 26 kilogram peynir yer."
+  },
+  {
+    "id": "q-eu-louvre",
+    "countryCode": "FR", "minAge": 4, "maxAge": 99,
+    "question": "Louvre Müzesi hangi şehirdedir?",
+    "emoji": "🏛️",
+    "options": ["Londra", "Roma", "Paris", "Barselona"],
+    "correctIndex": 2,
+    "explanation": "Louvre Paris'te! Dünyanın en büyük müzesi. İçinde 35.000'den fazla sanat eseri var."
+  },
+  {
+    "id": "q-fr-capital",
+    "countryCode": "FR", "minAge": 4, "maxAge": 99,
+    "question": "Fransa'nın başkenti neresidir?",
+    "emoji": "🗺️",
+    "options": ["Lyon", "Marsilya", "Paris", "Bordeaux"],
+    "correctIndex": 2,
+    "explanation": "Paris Fransa'nın başkentidir! 'Işık Şehri' olarak da bilinen Paris, moda ve sanatın dünya merkezidir."
+  },
+  {
+    "id": "q-fr-baguette",
+    "countryCode": "FR", "minAge": 4, "maxAge": 99,
+    "question": "Fransa'nın ünlü uzun ekmeğinin adı nedir?",
+    "emoji": "🥖",
+    "options": ["Kruvasan", "Bagel", "Baget", "Brioche"],
+    "correctIndex": 2,
+    "explanation": "Baget Fransa'nın simgesi haline gelmiş uzun ekmektir! Her gün Fransa'da 30 milyondan fazla baget satılıyor."
+  },
+  {
+    "id": "q-ch-matterhorn",
+    "countryCode": "CH", "minAge": 4, "maxAge": 99,
+    "question": "Matterhorn dağı hangi ülkededir?",
+    "emoji": "⛰️",
+    "options": ["Avusturya", "İtalya", "İsviçre", "Fransa"],
+    "correctIndex": 2,
+    "explanation": "Matterhorn İsviçre'dedir! 4478 metre yüksekliğiyle üçgen şekli o kadar mükemmel ki neredeyse çizilmiş gibi."
+  },
+  {
+    "id": "q-ch-chocolate",
+    "countryCode": "CH", "minAge": 4, "maxAge": 99,
+    "question": "İsviçre hangi tatlı ile dünya çapında ünlüdür?",
+    "emoji": "🍫",
+    "options": ["Dondurma", "Çikolata", "Kek", "Şeker"],
+    "correctIndex": 1,
+    "explanation": "İsviçre çikolatası dünya çapında ünlüdür! İsviçreliler kişi başı yılda 10 kg çikolata yer — dünya rekoru!"
+  },
+  {
+    "id": "q-ch-watches",
+    "countryCode": "CH", "minAge": 8, "maxAge": 99,
+    "question": "İsviçre hangi ürünleriyle dünyada en ünlüdür?",
+    "emoji": "⌚",
+    "options": ["Araba", "Saat", "Bilgisayar", "Uçak"],
+    "correctIndex": 1,
+    "explanation": "İsviçre saatleri dünya çapında ünlüdür! Dünyanın en pahalı saatlerinin büyük çoğunluğu İsviçre'de üretilir."
+  },
+  {
+    "id": "q-it-colosseum",
+    "countryCode": "IT", "minAge": 4, "maxAge": 99,
+    "question": "Kolezyum hangi şehirdedir?",
+    "emoji": "🏟️",
+    "options": ["Napoli", "Milano", "Roma", "Venedik"],
+    "correctIndex": 2,
+    "explanation": "Kolezyum Roma'dadır! 2000 yıl önce 50.000 kişi gladyatör maçları izliyordu. Bugün hâlâ ayakta!"
+  },
+  {
+    "id": "q-it-pizza",
+    "countryCode": "IT", "minAge": 4, "maxAge": 99,
+    "question": "Pizza hangi ülkeden dünyaya yayılmıştır?",
+    "emoji": "🍕",
+    "options": ["İspanya", "Fransa", "İtalya", "Yunanistan"],
+    "correctIndex": 2,
+    "explanation": "Pizza İtalya'dan dünyaya yayılmıştır! İlk pizza Napoli şehrinde 18. yüzyılda yapıldı."
+  },
+  {
+    "id": "q-it-venice",
+    "countryCode": "IT", "minAge": 4, "maxAge": 99,
+    "question": "Venedik şehrinde taşıma nasıl yapılır?",
+    "emoji": "🚢",
+    "options": ["Araba ile", "Bisiklet ile", "Gondol ve teknelerle", "Tren ile"],
+    "correctIndex": 2,
+    "explanation": "Venedik'te araçlar yok! Kanallar üzerinde gondol ve teknelerle ulaşılır. 100'den fazla ada, 400'den fazla köprü var."
+  },
+  {
+    "id": "q-it-leaning-tower",
+    "countryCode": "IT", "minAge": 4, "maxAge": 99,
+    "question": "Pisa Kulesi neden eğridir?",
+    "emoji": "🗼",
+    "options": ["Deprem geçirdi", "İnşaat hatası yaptılar", "Zemin çöktü", "Rüzgar eğdi"],
+    "correctIndex": 2,
+    "explanation": "Pisa Kulesi inşaat sırasında zemin çöktüğü için eğildi! 800 yıldır bu haliyle duruyor."
+  },
+  {
+    "id": "q-gr-acropolis",
+    "countryCode": "GR", "minAge": 4, "maxAge": 99,
+    "question": "Akropolis hangi şehirdedir?",
+    "emoji": "🏛️",
+    "options": ["Selanik", "Atina", "Rodos", "Korfu"],
+    "correctIndex": 1,
+    "explanation": "Akropolis Yunanistan'ın başkenti Atina'dadır! 2500 yıllık bu tapınak tepenin üzerinde şehre hükmeder."
+  },
+  {
+    "id": "q-gr-olympics",
+    "countryCode": "GR", "minAge": 4, "maxAge": 99,
+    "question": "Olimpiyat Oyunları ilk kez hangi ülkede düzenlendi?",
+    "emoji": "🏅",
+    "options": ["Roma", "Mısır", "Yunanistan", "Türkiye"],
+    "correctIndex": 2,
+    "explanation": "Olimpiyat Oyunları ilk kez MÖ 776'da Yunanistan'da düzenlendi! Modern oyunlar 1896'da yeniden başlatıldı."
+  },
+  {
+    "id": "q-ro-dracula",
+    "countryCode": "RO", "minAge": 8, "maxAge": 99,
+    "question": "Drakula efsanesi hangi ülkeyle ilişkilidir?",
+    "emoji": "🧛",
+    "options": ["Bulgaristan", "Macaristan", "Romanya", "Sırbistan"],
+    "correctIndex": 2,
+    "explanation": "Drakula Romanya'nın Transilvanya bölgesindeki Bran Kalesi'yle ilişkilendirilir! Efsane burada doğdu."
+  },
+  {
+    "id": "q-eu-biggest-country",
+    "countryCode": "EU", "minAge": 8, "maxAge": 99,
+    "question": "Avrupa'nın en büyük ülkesi hangisidir?",
+    "emoji": "🗺️",
+    "options": ["Almanya", "Fransa", "Rusya", "İspanya"],
+    "correctIndex": 2,
+    "explanation": "Rusya Avrupa'nın en büyük ülkesidir! Hatta Rusya dünyanın en büyük ülkesi — 11 saat diliminde yayılıyor!"
+  },
+  {
+    "id": "q-eu-smallest-country",
+    "countryCode": "EU", "minAge": 8, "maxAge": 99,
+    "question": "Dünyanın en küçük ülkesi hangisidir?",
+    "emoji": "🔍",
+    "options": ["Monako", "San Marino", "Vatikan", "Lihtenştayn"],
+    "correctIndex": 2,
+    "explanation": "Vatikan dünyanın en küçük ülkesidir! Sadece 0.44 km² — bir park kadar bile değil! Roma içinde bir devlet."
+  },
+  {
+    "id": "q-eu-eiffel-height",
+    "countryCode": "FR", "minAge": 4, "maxAge": 99,
+    "question": "Eyfel Kulesi kaç metre yüksekliğindedir?",
+    "emoji": "📏",
+    "options": ["150 m", "200 m", "270 m", "324 m"],
+    "correctIndex": 3,
+    "explanation": "Eyfel Kulesi 324 metre yüksekliğindedir! 1889'da inşa edildi ve uzun yıllar dünyanın en yüksek yapısıydı."
+  },
+  {
+    "id": "q-nl-windmills",
+    "countryCode": "NL", "minAge": 4, "maxAge": 99,
+    "question": "Hollanda hangi simgesiyle dünya çapında tanınır?",
+    "emoji": "🌷",
+    "options": ["Piramitler", "Yel değirmenleri ve laleler", "Şatolar", "Volkanlar"],
+    "correctIndex": 1,
+    "explanation": "Hollanda yel değirmenleri ve lalelerle ünlüdür! Ülkenin büyük kısmı deniz seviyesinin altında olduğundan yel değirmenleri suyu pompalıyordu."
+  },
+  {
+    "id": "q-es-barcelona",
+    "countryCode": "ES", "minAge": 4, "maxAge": 99,
+    "question": "Sagrada Familia kilisesi hangi şehirdedir?",
+    "emoji": "⛪",
+    "options": ["Madrid", "Sevilla", "Barselona", "Valencia"],
+    "correctIndex": 2,
+    "explanation": "Sagrada Familia Barselona'dadır! 1882'de inşaata başlandı ve hâlâ devam ediyor — dünyanın en uzun inşaatlarından!"
+  },
+  {
+    "id": "q-gb-bigben",
+    "countryCode": "GB", "minAge": 4, "maxAge": 99,
+    "question": "Big Ben hangi şehirdedir?",
+    "emoji": "🕰️",
+    "options": ["Edinburgh", "Manchester", "Londra", "Birmingham"],
+    "correctIndex": 2,
+    "explanation": "Big Ben Londra'dadır! Aslında adı Elizabeth Kulesi — Big Ben sadece içindeki büyük çanın lakabı."
+  },
+  {
+    "id": "q-eu-mediterranean",
+    "countryCode": "EU", "minAge": 8, "maxAge": 99,
+    "question": "Akdeniz'e kıyısı olmayan ülke hangisidir?",
+    "emoji": "🌊",
+    "options": ["İtalya", "Fransa", "Almanya", "İspanya"],
+    "correctIndex": 2,
+    "explanation": "Almanya'nın Akdeniz'e kıyısı yoktur! Kuzey Denizi ve Baltık Denizi'ne kıyısı var."
+  },
+  {
+    "id": "q-eu-euro",
+    "countryCode": "EU", "minAge": 8, "maxAge": 99,
+    "question": "Euro parası hangi yılda kullanılmaya başlandı?",
+    "emoji": "💶",
+    "options": ["1990", "1995", "2002", "2010"],
+    "correctIndex": 2,
+    "explanation": "Euro 2002 yılında fiziksel olarak kullanılmaya başlandı! Bugün 20'den fazla Avrupa ülkesi Euro kullanıyor."
+  },
+  {
+    "id": "q-be-chocolate",
+    "countryCode": "BE", "minAge": 4, "maxAge": 99,
+    "question": "Belçika hangi tatlı ile dünyaca ünlüdür?",
+    "emoji": "🍫",
+    "options": ["Macaron", "Wafel ve çikolata", "Tiramisu", "Şekerleme"],
+    "correctIndex": 1,
+    "explanation": "Belçika wafel ve çikolatası dünyaca meşhur! Brüksel'de her köşede çikolata dükkanı var."
+  },
+  {
+    "id": "q-cz-prague",
+    "countryCode": "CZ", "minAge": 4, "maxAge": 99,
+    "question": "Prag hangi ülkenin başkentidir?",
+    "emoji": "🏰",
+    "options": ["Slovakya", "Avusturya", "Polonya", "Çek Cumhuriyeti"],
+    "correctIndex": 3,
+    "explanation": "Prag Çek Cumhuriyeti'nin başkentidir! 'Altın Şehir' olarak bilinen Prag, Orta Avrupa'nın en güzel şehirlerinden biri."
+  },
+  {
+    "id": "q-pl-warsaw",
+    "countryCode": "PL", "minAge": 4, "maxAge": 99,
+    "question": "Polonya'nın başkenti hangisidir?",
+    "emoji": "🦅",
+    "options": ["Krakow", "Gdansk", "Varşova", "Wroclaw"],
+    "correctIndex": 2,
+    "explanation": "Varşova Polonya'nın başkentidir! II. Dünya Savaşı'nda büyük zarar gördü ama yeniden inşa edilerek güzel bir şehire dönüştü."
+  },
+  {
+    "id": "q-eu-danube",
+    "countryCode": "EU", "minAge": 8, "maxAge": 99,
+    "question": "Tuna Nehri kaç ülkeden geçer?",
+    "emoji": "🏞️",
+    "options": ["4", "7", "10", "15"],
+    "correctIndex": 2,
+    "explanation": "Tuna Nehri 10 ülkeden geçer! Almanya'dan başlayıp Karadeniz'e dökülen Avrupa'nın ikinci uzun nehridir."
+  },
+  {
+    "id": "q-eu-longest-river",
+    "countryCode": "EU", "minAge": 8, "maxAge": 99,
+    "question": "Avrupa'nın en uzun nehri hangisidir?",
+    "emoji": "🌊",
+    "options": ["Tuna", "Ren", "Volga", "Tems"],
+    "correctIndex": 2,
+    "explanation": "Volga Nehri Avrupa'nın en uzun nehridir! 3530 km uzunluğuyla Rusya içinden geçerek Hazar Denizi'ne dökülür."
+  },
+  {
+    "id": "q-eu-mount-blanc",
+    "countryCode": "EU", "minAge": 8, "maxAge": 99,
+    "question": "Avrupa'nın en yüksek dağı hangisidir (Alpler'de)?",
+    "emoji": "🏔️",
+    "options": ["Matterhorn", "Elbrus", "Mont Blanc", "Jungfrau"],
+    "correctIndex": 2,
+    "explanation": "Mont Blanc 4808 metre ile Alpler'in ve Batı Avrupa'nın en yüksek dağıdır! Fransa ve İtalya sınırında yer alır."
+  },
+  {
+    "id": "q-eu-languages",
+    "countryCode": "EU", "minAge": 8, "maxAge": 99,
+    "question": "Avrupa Birliği'nde kaç resmi dil vardır?",
+    "emoji": "🗣️",
+    "options": ["10", "15", "24", "30"],
+    "correctIndex": 2,
+    "explanation": "AB'nin 24 resmi dili var! Bu yüzden AB belgeler tüm bu dillere çevrilir — en büyük çeviri servisi AB'de!"
+  },
+  {
+    "id": "q-eu-fjord",
+    "countryCode": "NO", "minAge": 8, "maxAge": 99,
+    "question": "Fiyort nedir?",
+    "emoji": "🏔️",
+    "options": ["Bir tür balık", "Dar ve uzun deniz koyları", "Karlı dağ zirvesi", "İskandinav dansı"],
+    "correctIndex": 1,
+    "explanation": "Fiyortlar buzulların oyduğu dar ve derin deniz koylarıdır! Norveç binlerce fiyorduyla dünya çapında ünlüdür."
+  },
+  {
+    "id": "q-eu-northern-lights",
+    "countryCode": "FI", "minAge": 4, "maxAge": 99,
+    "question": "Kuzey Işıkları (Aurora Borealis) en iyi nerede görülür?",
+    "emoji": "🌌",
+    "options": ["İspanya ve İtalya", "Fransa ve Almanya", "Norveç, Finlandiya ve İsveç", "Türkiye ve Yunanistan"],
+    "correctIndex": 2,
+    "explanation": "Kuzey Işıkları en iyi Norveç, Finlandiya ve İsveç'te görülür! Bu büyüleyik ışık gösterisi güneş rüzgarlarından oluşur."
+  },
+  {
+    "id": "q-eu-airplane-speed",
+    "countryCode": "EU", "minAge": 8, "maxAge": 99,
+    "question": "Bir yolcu uçağı saatte kaç km hız yapar?",
+    "emoji": "✈️",
+    "options": ["200-300 km", "400-500 km", "800-950 km", "1500 km"],
+    "correctIndex": 2,
+    "explanation": "Yolcu uçakları saatte yaklaşık 800-950 km hız yapar! İstanbul-Paris arası yaklaşık 3-4 saatte gidilir."
+  },
+  {
+    "id": "q-eu-cloud-height",
+    "countryCode": "EU", "minAge": 4, "maxAge": 99,
+    "question": "Uçaklar genellikle bulutların ne kadar üstünde uçar?",
+    "emoji": "☁️",
+    "options": ["100 metre", "1000 metre", "3000 metre üstünde", "10 metre"],
+    "correctIndex": 2,
+    "explanation": "Yolcu uçakları genellikle 10.000-12.000 metre yükseklikte uçar — bulutların çok üstünde! Bu yüzden her zaman güneş görürsün."
+  }
+]

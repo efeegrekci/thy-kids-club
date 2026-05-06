@@ -1,0 +1,115 @@
+.popupContainer {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 296px;
+  display: flex;
+  align-items: center;
+  padding: 16px;
+  pointer-events: none;
+  z-index: 14;
+}
+
+.popup {
+  width: 100%;
+  background: white;
+  border-radius: 28px;
+  box-shadow:
+    0 20px 60px rgba(0, 0, 0, 0.2),
+    0 6px 20px rgba(123, 94, 167, 0.18);
+  overflow: hidden;
+  cursor: pointer;
+  font-family: 'Fredoka', sans-serif;
+  pointer-events: auto;
+}
+
+.illustration {
+  height: 152px;
+  background: linear-gradient(135deg,
+    #ff9a9e 0%,
+    #fecfef 28%,
+    #ffecd2 52%,
+    #a1c4fd 76%,
+    #c2e9fb 100%
+  );
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Dekoratif daireler */
+.illustration::before {
+  content: '';
+  position: absolute;
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.18);
+  top: -70px;
+  right: -50px;
+}
+
+.illustration::after {
+  content: '';
+  position: absolute;
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.12);
+  bottom: -50px;
+  left: -25px;
+}
+
+.illustrationEmoji {
+  font-size: 5.5rem;
+  filter: drop-shadow(0 8px 16px rgba(0, 0, 0, 0.18));
+  animation: float 3s ease-in-out infinite;
+  position: relative;
+  z-index: 1;
+}
+
+.body {
+  padding: 16px 18px 18px;
+}
+
+.title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin: 0 0 8px;
+  line-height: 1.2;
+}
+
+.text {
+  font-size: 0.9rem;
+  color: #555;
+  line-height: 1.45;
+  margin: 0 0 12px;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 10px;
+  border-top: 2px dashed rgba(123, 94, 167, 0.2);
+}
+
+.counter {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #7b5ea7;
+  background: linear-gradient(135deg, #f5f0ff, #ede8ff);
+  padding: 4px 12px;
+  border-radius: 20px;
+  border: 2px solid rgba(123, 94, 167, 0.2);
+}
+
+.star {
+  font-size: 1.3rem;
+  display: inline-block;
+  animation: star-spin 3s ease-in-out infinite;
+}

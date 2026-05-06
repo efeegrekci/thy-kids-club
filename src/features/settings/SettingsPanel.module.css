@@ -1,0 +1,229 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  font-family: 'Fredoka', sans-serif;
+  overflow-y: auto;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 20px 18px 14px;
+  background: linear-gradient(135deg, #4a4a6a 0%, #2d2d4a 100%);
+  color: white;
+  flex-shrink: 0;
+}
+
+.headerIcon {
+  font-size: 1.6rem;
+}
+
+.headerTitle {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.section {
+  padding: 16px 18px;
+  border-bottom: 1px solid #eee;
+}
+
+.sectionTitle {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #7b5ea7;
+  margin: 0 0 12px;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+/* Dil */
+.langRow {
+  display: flex;
+  gap: 8px;
+}
+
+.langBtn {
+  flex: 1;
+  padding: 10px;
+  border: 2px solid #ddd;
+  border-radius: 12px;
+  background: white;
+  font-family: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.langBtn:hover {
+  border-color: #7b5ea7;
+}
+
+.langBtnActive {
+  border-color: #7b5ea7;
+  background: #f5f0ff;
+  color: #7b5ea7;
+}
+
+/* Ebeveyn kilidi */
+.lockDesc {
+  font-size: 0.85rem;
+  color: #666;
+  margin: 0 0 12px;
+  line-height: 1.4;
+}
+
+.mathChallenge {
+  background: #f5f0ff;
+  border-radius: 12px;
+  padding: 12px;
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+.mathQuestion {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #7b5ea7;
+}
+
+.lockRow {
+  display: flex;
+  gap: 8px;
+}
+
+.lockInput {
+  flex: 1;
+  padding: 10px 14px;
+  border: 2px solid #ddd;
+  border-radius: 12px;
+  font-family: inherit;
+  font-size: 1.1rem;
+  font-weight: 700;
+  text-align: center;
+  outline: none;
+  transition: border-color 0.15s ease;
+  -moz-appearance: textfield;
+}
+
+.lockInput::-webkit-outer-spin-button,
+.lockInput::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.lockInput:focus {
+  border-color: #7b5ea7;
+}
+
+.lockInputError {
+  border-color: #e05252;
+  background: #fff5f5;
+}
+
+.unlockBtn {
+  padding: 10px 16px;
+  background: linear-gradient(135deg, #7b5ea7, #4fa3d1);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-family: inherit;
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.15s ease;
+}
+
+.unlockBtn:hover {
+  transform: translateY(-1px);
+}
+
+.lockError {
+  font-size: 0.8rem;
+  color: #e05252;
+  margin: 8px 0 0;
+}
+
+/* Toggle switch */
+.toggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 0;
+  cursor: pointer;
+  gap: 12px;
+}
+
+.toggle + .toggle {
+  border-top: 1px solid #f0f0f0;
+}
+
+.toggleLabel {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #333;
+}
+
+.toggleDesc {
+  font-size: 0.75rem;
+  font-weight: 400;
+  color: #888;
+}
+
+.toggleSwitch {
+  position: relative;
+  width: 48px;
+  height: 26px;
+  border-radius: 13px;
+  border: none;
+  background: #ddd;
+  cursor: pointer;
+  transition: background 0.2s ease;
+  flex-shrink: 0;
+}
+
+.toggleOn {
+  background: #7b5ea7;
+}
+
+.toggleThumb {
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: white;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  transition: transform 0.2s ease;
+}
+
+.toggleOn .toggleThumb {
+  transform: translateX(22px);
+}
+
+/* Reset */
+.resetBtn {
+  width: 100%;
+  padding: 12px;
+  background: white;
+  border: 2px solid #e05252;
+  border-radius: 12px;
+  font-family: inherit;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #e05252;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.resetBtn:hover {
+  background: #fff5f5;
+}

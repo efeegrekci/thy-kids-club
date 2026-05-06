@@ -1,0 +1,28 @@
+{
+  "code": "DE",
+  "nameKey": "country.DE",
+  "capital": "Berlin",
+  "flagEmoji": "🇩🇪",
+  "greetingPhrase": "Hallo!",
+  "funFacts": [
+    {
+      "id": "de-1",
+      "text": "Almanya'da 1500'den fazla çeşit bira yapılır ve 300'den fazla çeşit ekmek! Ekmek kültürü o kadar önemli ki UNESCO tarafından kültürel miras ilan edildi. 🍞",
+      "minAge": 4,
+      "maxAge": 99
+    },
+    {
+      "id": "de-2",
+      "text": "Baskı makinesi Almanya'da icat edildi! Johannes Gutenberg 1440'ta kitapları hızlı basmayı buldu ve bu buluş dünyayı değiştirdi — herkes okumayı öğrenebildi! 📚",
+      "minAge": 4,
+      "maxAge": 99
+    },
+    {
+      "id": "de-3",
+      "text": "Almanya'da 20.000'den fazla kale var! Dünyanın en fazla kaleye sahip ülkesi. Ren Nehri boyunca sürüklenen tekneden onlarca kale görülebilir. 🏰",
+      "minAge": 8,
+      "maxAge": 99
+    }
+  ],
+  "landmarks": []
+}
